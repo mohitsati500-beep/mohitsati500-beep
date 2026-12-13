@@ -5,9 +5,9 @@
   Curious about intelligent systems and learning by building practical projects.
 </p>
 
-<p align="center">
-  <a href="https://github.com/mohitsati500-beep">Connect with me on GitHub</a>
-</p>
+### 🌐 Socials
+
+[Instagram](https://www.instagram.com/moh_it_x02?fqnt=MTB5dHlxOWVkdDhvMQ==) · [LinkedIn](https://www.linkedin.com/in/mohit-sati-67a1503a7?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [X](https://x.com/Mohit_sati07) · [GitHub](https://github.com/mohitsati500-beep)
 
 ---
 
